@@ -88,6 +88,7 @@ key_binder:
   bindings:
     - { when: has_menu, accept: Return, send: space }
     - { when: has_menu, accept: space, send: Page_Down }
+    - { when: has_menu, accept: Shift+spacea, send: Page_Up }
 
 recognizer:
   import_preset: default
