@@ -2,8 +2,10 @@ patch:
   "engine/processors/@before 0": predictor
   "engine/translators/@before 0": predict_translator
   "switches/+":
-    - { name: prediction, states: [ 關閉預測, 開啟預測 ], reset: 1 }
+      - name: prediction
+        reset: 0                        # Default: [開: 1 / 關: 0], [Ctrl+`] -> Quick win
+        states: [ 關閉預測, 開啟預測 ]
   predictor:
-    db: ./predict/predict-zht.db          # predict-{zhs,zht,merged}.db
+    db: ./predict/predict-zht.db        # predict-{zhs,zht,merged}.db
     # max_candidates: 9
     # max_iterations: 1
