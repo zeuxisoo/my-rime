@@ -38,6 +38,8 @@ function deploy_rime_root {
 function install {
     echo "Installing"
 
+    pushd ./my-quick && bash ./script/download-predict.sh && popd
+
     for yaml in `ls ./my-quick`; do
         echo "> copying ... $yaml"
         cp -Rf "./my-quick/$yaml" "$MY_RIME_ROOT/$yaml"
